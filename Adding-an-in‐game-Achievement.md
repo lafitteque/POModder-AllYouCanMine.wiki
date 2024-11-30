@@ -7,7 +7,7 @@ A lot of the achievements in All You Can Mine use this hook, they are found in A
 ## 1) Declare your achievement 
 
 In your modInit in your mod_main.gd, you just have to declare a new achievement as follows : 
-`data_achievements = get_node("/root/ModLoader/POModder-AllYouCanMine").data_achievements.add_achievement(id : String , stage : String)`
+`get_node("/root/ModLoader/POModder-AllYouCanMine").data_achievements.add_achievement(id : String , stage : String)`
 
 The id should be the same as in step 2 and the stage is the name of the stage your achievement should be loaded in. The different stages names are MultiplayerLoadoutModStage, Relichunt, ... If you want your achievement to appear in any LevelStage (no matter which gamemode as long as it is a LevelStage), just use `stage = "LevelStage"`
 
