@@ -22,9 +22,8 @@ All You Can Mine Allows you to add in-game achievements, new effects to the chao
 
 ## If you want to mod but are a beginner
 
-You can easily create new assignments by changing the parameters of the game. Follow this tutorial to learn how to do it.
+You can easily create new assignments by changing the parameters of the game. Follow  to learn how to do it.
 
-*link*
 
 
 ## If you already know how to mod or really want to dig more
