@@ -17,7 +17,7 @@ Hello, this is a Dome Keeper Mod that adds :
 
 # You want to use this mod as a dependency?
 
-All You Can Mine Allows you to add in-game achievements, new effects to the chaos tile and a new game mode. It also lets modders create 
+All You Can Mine allows you to add in-game achievements, new effects to the chaos tile and a new game mode. It also lets modders create 
 
 
 ## If you want to mod but are a beginner
