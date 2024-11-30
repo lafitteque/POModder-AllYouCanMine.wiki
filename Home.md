@@ -22,15 +22,15 @@ All You Can Mine Allows you to add in-game achievements, new effects to the chao
 
 ## If you want to mod but are a beginner
 
-You can easily create new assignments by changing the parameters of the game. Follow  to learn how to do it.
+You can easily create new assignments by changing the parameters of the game. Follow this tutorial to learn how to do it.
 
 
 
 ## If you already know how to mod or really want to dig more
 
-If you want to know how to create your own game mode : *link*
+If you want to know how to create your own game mode follow [these steps](https://github.com/lafitteque/POModder-AllYouCanMine/wiki/Adding-a-new-Game-Mode).
 
-Want to add a new achievement? Easy, follow these steps : *link*
+Want to add a new achievement? Easy, follow  [these steps](https://github.com/lafitteque/POModder-AllYouCanMine/wiki/Adding-an-in%E2%80%90game-Achievement)
 
-Maybe you would like to add effects on the chaos tile as explained here : *link*
+Maybe you would like to add effects on the chaos tile as explained [here](https://github.com/lafitteque/POModder-AllYouCanMine/wiki/Adding-a-new-chaos-tile-effect) 
 
