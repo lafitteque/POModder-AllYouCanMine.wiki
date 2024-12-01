@@ -7,7 +7,10 @@ A lot of the achievements in All You Can Mine use this hook, they are found in A
 ## 1) Declare your achievement 
 
 In your modInit in your mod_main.gd, you just have to declare a new achievement as follows : 
-`get_node("/root/ModLoader/POModder-AllYouCanMine").data_achievements.add_achievement(id : String , stage : String)`
+
+```GDScript
+get_node("/root/ModLoader/POModder-AllYouCanMine").data_achievements.add_achievement(id : String , stage : String)
+```
 
 The id should be the same as in step 2 and the stage is the name of the stage your achievement should be loaded in. The different stages names are MultiplayerLoadoutModStage, Relichunt, ... If you want your achievement to appear in any LevelStage (no matter which gamemode as long as it is a LevelStage), just use `stage = "LevelStage"`
 
@@ -26,9 +29,10 @@ Your achievement should call `get_parent().unlockAchievement(id : String)` to un
 
 Your achievement scene file should be names exactly the same as your achievement id (step 1 and 2). Then simply override it into the right folder : 
 
-`
+```GDScript
 var my_achievement = preload(path)
-my_achievement.take_over_path("res://mods-unpacked/POModder-AllYouCanMine/content/Achievements/myAchievementId.tscn")`
+my_achievement.take_over_path("res://mods-unpacked/POModder-AllYouCanMine/content/Achievements/myAchievementId.tscn")
+```
 
 
 
