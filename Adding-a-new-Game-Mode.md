@@ -69,16 +69,18 @@ func set_gamemode_loadout(loadout_scene) -> void:
 When a game mode is selected and the run button is pressed, the game looks for a scene in : 
 "res://content/gamemode/gamemodename/Gamemodename.tscn". If the original gamemodes already offer what you need, just use : 
 
-`var your_gamemode= preload("res://content/gamemode/relichunt/Relichunt.tscn")
+```GDScript
+var your_gamemode= preload("res://content/gamemode/relichunt/Relichunt.tscn")
 your_gamemode.take_over_path("res://content/gamemode/yourgamemode/Yourgamemode.tscn")
-`
+```
+
 This scene is used to trigger the finale wave, or winning conditions.
 As I didn't want to really look in what was necessary to create my own, I just used the vanilla one and manage my winning condition by giving to the game the winning conditions of the relichunt whenever my winning conditions are fulfilled. Here is an exemple : 
 
-`
+```GDScript
 Data.apply("inventory.relic", 1)
 Data.apply("monsters.wavepresent", false)
-`
+```
 
 I trigger the final battle by giving a relic and then I end the battle, forcing the game to end. This is not beautiful coding and it would be much better to code your own gamemode scene. Yet, it works for simple usecases.
 
@@ -88,10 +90,9 @@ I trigger the final battle by giving a relic and then I end the battle, forcing 
 In order to prepare the gamemodes, the game needs to know which archetype to use and which worldmodifiers to apply, this is done by adding a scene to the tree in the group "gamemodes-prepare". It should have the following method : 
 
 
-`
+```GDScript
 func prepareGameMode(modeId, levelStartData):
-
-`
+```
 
 Have a look at the examples. The CoreSaver gamemode-prepare script can be copy pasted (just change the archetype paths) for simple usecases.
 
