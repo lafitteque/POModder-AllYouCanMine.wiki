@@ -21,9 +21,10 @@ Just use registerGameMode(gameModeId:String) in your modInit (in mod_main.gd). W
 This is where All You Can Mine comes in handy. You will need to add a scene to the tree in the group "gamemode-loadout" with a script attached to it. 
 This script needs to have the following functions and attributes : 
 
-`var id : String # name of the game mode, should be the same as in step 1
-
-func initialize_from_loadout(loadout_scene) -> void:
+```GDScript
+var id : String # name of the game mode, should be the same as in step 1
+```
+`func initialize_from_loadout(loadout_scene) -> void:
     # Called in the _ready of MultiplayerLoadoutStage.gd
     # Use it to modify things from the loadout if needed or connect signals`
 
