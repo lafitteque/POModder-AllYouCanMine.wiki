@@ -21,11 +21,11 @@ Just use registerGameMode(gameModeId:String) in your modInit (in mod_main.gd). W
 This is where All You Can Mine comes in handy. You will need to add a scene to the tree in the group "gamemode-loadout" with a script attached to it. 
 This script needs to have the following functions and attributes : 
 
-```var id : String # name of the game mode, should be the same as in step 1`
+`var id : String # name of the game mode, should be the same as in step 1
 
 func initialize_from_loadout(loadout_scene) -> void:
     # Called in the _ready of MultiplayerLoadoutStage.gd
-    # Use it to modify things from the loadout if needed or connect signals
+    # Use it to modify things from the loadout if needed or connect signals`
 
 func generate_ui_block(loadout_scene) -> Node:
     # Used to add a UI Block in the loadout. Look at the tree of the loadout scene, there are blocks for each game mode, you can basically
@@ -59,7 +59,7 @@ func set_gamemode_loadout(loadout_scene) -> void:
     # var coresaver_loadout = GameWorld.lastLoadoutsByMode.get("relichunt").duplicate()
     # coresaver_loadout.difficulty = 3
     # coresaver_loadout.modeId = id
-    # coresaver_loadout.worldId = GameWorld.getNextRandomWorldId()```
+    # coresaver_loadout.worldId = GameWorld.getNextRandomWorldId()`
 
 
 ## 3) Create a gamemode scene and add it to the vanilla game.
