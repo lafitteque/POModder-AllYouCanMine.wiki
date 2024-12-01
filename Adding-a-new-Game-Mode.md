@@ -14,7 +14,7 @@ For game modes that don't depend on All You Can Mine's features, there should be
 
 ## 1) Register your game mode
 
-Just use registerGameMode(gameModeId:String) in your modInit (in mod_main.gd). With this, a new button will appear in the loadout, but you will not be able to use it as the configuration of the loadout isn't known by the game.
+Just use `registerGameMode(gameModeId:String)` in your modInit (in mod_main.gd). With this, a new button will appear in the loadout, but you will not be able to use it as the configuration of the loadout isn't known by the game.
 
 ## 2) Prepare the loadout
 
