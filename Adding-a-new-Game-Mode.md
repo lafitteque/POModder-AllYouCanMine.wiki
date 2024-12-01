@@ -23,8 +23,8 @@ This script needs to have the following functions and attributes :
 
 ```GDScript
 var id : String # name of the game mode, should be the same as in step 1
-```
-`func initialize_from_loadout(loadout_scene) -> void:
+
+func initialize_from_loadout(loadout_scene) -> void:
     # Called in the _ready of MultiplayerLoadoutStage.gd
     # Use it to modify things from the loadout if needed or connect signals`
 
@@ -60,7 +60,8 @@ func set_gamemode_loadout(loadout_scene) -> void:
     # var coresaver_loadout = GameWorld.lastLoadoutsByMode.get("relichunt").duplicate()
     # coresaver_loadout.difficulty = 3
     # coresaver_loadout.modeId = id
-    # coresaver_loadout.worldId = GameWorld.getNextRandomWorldId()`
+    # coresaver_loadout.worldId = GameWorld.getNextRandomWorldId()
+```
 
 
 ## 3) Create a gamemode scene and add it to the vanilla game.
