@@ -61,8 +61,8 @@ func set_gamemode_loadout(loadout_scene) -> void:
     # coresaver_loadout.difficulty = 3
     # coresaver_loadout.modeId = id
     # coresaver_loadout.worldId = GameWorld.getNextRandomWorldId()
-
 `
+
 ## 3) Create a gamemode scene and add it to the vanilla game.
 
 When a game mode is selected and the run button is pressed, the game looks for a scene in : 
