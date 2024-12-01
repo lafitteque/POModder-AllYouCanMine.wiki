@@ -28,7 +28,7 @@ func initialize_from_loadout(loadout_scene) -> void:
     # Called in the _ready of MultiplayerLoadoutStage.gd
     # Use it to modify things from the loadout if needed or connect signals
 
-func generate_ui_block(loadout_scene) -> Node2D:
+func generate_ui_block(loadout_scene) -> Node:
     # Used to add a UI Block in the loadout. Look at the tree of the loadout scene, there are blocks for each game mode, you can basically
     # copy and paste another game mode UI block and rename it
 
