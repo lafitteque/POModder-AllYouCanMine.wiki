@@ -68,9 +68,10 @@ Your mapArchetype must be written inside your assignment.yaml (which needs to be
 
 ## If you already know how to mod or really want to dig more
 
-If you want to know how to create your own game mode follow [these steps](https://github.com/lafitteque/POModder-AllYouCanMine/wiki/Adding-a-new-Game-Mode).
+**Add your own game mode** : if you want to know how to create your own game mode follow [these steps](https://github.com/lafitteque/POModder-AllYouCanMine/wiki/Adding-a-new-Game-Mode).
 
-Want to add a new achievement? Easy, follow  [these steps](https://github.com/lafitteque/POModder-AllYouCanMine/wiki/Adding-an-in%E2%80%90game-Achievement)
+**Add your own achievements** : Want to add a new achievement? Easy, follow  [these steps](https://github.com/lafitteque/POModder-AllYouCanMine/wiki/Adding-an-in%E2%80%90game-Achievement)
 
-Maybe you would like to add effects on the chaos tile as explained [here](https://github.com/lafitteque/POModder-AllYouCanMine/wiki/Adding-a-new-chaos-tile-effect) 
+**Add your own chaos effects** : Maybe you would like to add effects on the chaos tile as explained [here](https://github.com/lafitteque/POModder-AllYouCanMine/wiki/Adding-a-new-chaos-tile-effect) 
 
+**Add your own tiles** : use [this example project](https://github.com/lafitteque/POModder-FakeResources) as a base to create your own tiles and drops. Please ask in the discord which tileData positions are available (vanilla + AllYouCanMine use -1 to 19 already and FakeResources uses 21, 22 and 23).
