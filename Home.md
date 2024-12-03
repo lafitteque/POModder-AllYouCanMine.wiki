@@ -17,7 +17,9 @@ Hello, this is a Dome Keeper Mod that adds :
 
 # You want to use this mod as a dependency?
 
-All You Can Mine allows you to add in-game achievements, add new effects to the chaos tiles and use the new worldmodifiers
+All You Can Mine is already based on a dependency that you can find [here](https://github.com/lafitteque/POModder-Dependency) and it's wiki is [here](https://github.com/lafitteque/POModder-Dependency/wiki).
+
+In addition to this dependency, All You Can Mine allows you to add in-game achievements, add new effects to the chaos tiles and use the new worldmodifiers. In shorts, to add things to All You Can Mine or use things from All You Can Mine
 
 
 ## If you want to mod but just by changing the game's parameters
